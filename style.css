@@ -1,0 +1,61 @@
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html{
+    height: 100dvh;
+    display: flex;
+    background: #000;
+}
+
+body{
+  width: 30rem;
+  margin: auto;
+  background: #fff;
+  padding: 0.1rem;
+  font-family: "Roboto", sans-serif;
+}
+
+.post {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.post-header {
+  display: grid;
+  grid-template-columns: 3rem 1fr 1.5rem;
+  align-items: center;
+  height: 3rem;
+}
+
+.post-header > i:first-of-type {
+  font-size: 2.5rem;
+}
+
+i {
+  font-size: 1.5rem;
+}
+
+.post-header > div {
+  margin-top: auto;
+  font-size: 1rem;
+  line-height: 0.2rem;
+}
+
+.post-img img{
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    width: 100%;
+}
+
+.post-body {
+    padding: 1rem;
+}
+
+.post-body i:last-of-type{
+    float: right;
+}
